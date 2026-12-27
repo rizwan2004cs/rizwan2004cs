@@ -32,7 +32,7 @@
   <rect x=".5" y=".5" width="1199" height="319" fill="none" stroke="#171717"/>
 
   <rect x="56" y="48" width="10" height="10" fill="#1f7a45"/>
-  <text x="76" y="58" class="mono" font-size="15" fill="#6b6964">mohammad-rizwan.tech</text>
+  <text x="76" y="58" class="mono" font-size="15" fill="#6b6964">mohammad-rizwan.com</text>
   <text x="54" y="128" font-size="58" font-weight="600" letter-spacing="-2" fill="#171717">Syed Mohammad Rizwan</text>
   <text x="56" y="168" font-size="24" fill="#4f4d48">AI engineer · Bengaluru · Associate Software Engineer (R&amp;D) at Novulis</text>
   <text x="56" y="200" font-size="18" fill="#6b6964">I build AI agents that don't break.</text>
@@ -49,5 +49,5 @@
     <rect class="packet" x="54" y="-16" width="10" height="10" fill="#1f7a45"/>
   </g>
 
-  <text x="1144" y="292" class="mono" font-size="13" fill="#6b6964" text-anchor="end">ask my agent → mohammad-rizwan.tech/agent</text>
+  <text x="1144" y="292" class="mono" font-size="13" fill="#6b6964" text-anchor="end">ask my agent → mohammad-rizwan.com/agent</text>
 </svg>
